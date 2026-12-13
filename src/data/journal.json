@@ -2,7 +2,7 @@
   "intro": "A running list of what I'm still working out. It's updated by editing one file, so it can stay honest.",
   "statuses": ["Exploring", "Researching", "In Development", "Experimenting", "Completed"],
   "items": [
-    { "id": "j-concretepoa", "title": "ConcretePOA", "status": "In Development", "since": "Mar 2026", "text": "The MVP is live. The next step is hearing from people who've dealt with POA rejections first-hand, and finding out what's missing." },
+    { "id": "j-concretepoa", "title": "ConcretePOA", "status": "Completed", "since": "Mar 2026", "text": "The MVP is live. The next step is hearing from people who've dealt with POA rejections first-hand, and finding out what's missing." },
     { "id": "j-speaking", "title": "Public speaking", "status": "Exploring", "since": "Throughout college", "text": "I've given a lot of presentations in college and I want to get better at it. I'm treating it as a skill I'm still learning, not one I've mastered." },
     { "id": "j-data-ai", "title": "Data science, AI and ML", "status": "Exploring", "since": "Dec 2025", "text": "Python for Data Science, AI/ML for geodata, Google AI Essentials: I'm working through the foundations while building small projects alongside." },
     { "id": "j-bhudhan", "title": "BHUDHAN", "status": "Completed", "since": "Dec 2024", "text": "The smart-farming system was built between December 2024 and April 2025." }
