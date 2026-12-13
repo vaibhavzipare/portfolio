@@ -1,3 +1,8 @@
+import { inject } from '@vercel/analytics';
+
+inject();
+
+
 import '../css/main.css';
 import '../css/animations.css';
 import '../css/responsive.css';
