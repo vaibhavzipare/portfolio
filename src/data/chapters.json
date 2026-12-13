@@ -45,12 +45,7 @@
         "title": "Data, AI and ML",
         "text": "Python for Data Science, a data-visualisation job simulation, AI/ML for Geodata Analytics from IIRS (ISRO) and Google AI Essentials. Alongside them I've built projects with machine learning or AI inside, like BHUDHAN and ConcretePOA."
       },
-      {
-        "id": "security",
-        "tag": "Learning",
-        "title": "Cybersecurity",
-        "text": "I've completed Cisco's Cybersecurity Essentials, enough to know how much more there is."
-      },
+  
       {
         "id": "speaking",
         "tag": "Exploring",
