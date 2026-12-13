@@ -54,8 +54,7 @@ function playIntro() {
       ${hasSound
         ? `<div class="intro-card__actions">
              <button type="button" class="btn btn--primary intro-card__start"><span class="rec-dot" aria-hidden="true"></span>Start the documentary</button>
-             <button type="button" class="intro-card__quiet">Continue without sound</button>
-             <p class="label intro-card__hint">Best experienced with sound on</p>
+           
            </div>`
         : '<button type="button" class="btn btn--small intro-card__skip">Skip introduction</button>'}`;
     document.body.appendChild(card);
