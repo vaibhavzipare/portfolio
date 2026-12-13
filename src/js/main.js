@@ -54,7 +54,8 @@ function playIntro() {
       ${hasSound
         ? `<div class="intro-card__actions">
              <button type="button" class="btn btn--primary intro-card__start"><span class="rec-dot" aria-hidden="true"></span>Start the documentary</button>
-             
+             <button type="button" class="intro-card__quiet">Continue without sound</button>
+             <p class="label intro-card__hint">Best experienced with sound on</p>
            </div>`
         : '<button type="button" class="btn btn--small intro-card__skip">Skip introduction</button>'}`;
     document.body.appendChild(card);
@@ -117,6 +118,15 @@ function initRail() {
   $('#rail-next')?.addEventListener('click', () => step(1));
 }
 
+/* Pictures lower on the page are lazy by default. Once the page has loaded, fetch them all in the
+   background (the opening card is the perfect moment) so nothing pops in while scrolling. */
+function warmImages() {
+  const go = () => $$('img[loading="lazy"]').forEach((img) => { img.loading = 'eager'; });
+  const idle = window.requestIdleCallback || ((fn) => setTimeout(fn, 300));
+  if (document.readyState === 'complete') idle(go);
+  else window.addEventListener('load', () => idle(go), { once: true });
+}
+
 function boot() {
   if (!$('#documentary')?.children.length) {
     document.body.insertAdjacentHTML('afterbegin', '<p class="noscript">Sorry, the story did not load. Please refresh the page.</p>');
@@ -128,6 +138,7 @@ function boot() {
   document.addEventListener('error', (e) => e.target?.tagName === 'IMG' && e.target.classList.add('is-broken'), true);
 
   const introDone = playIntro();
+  warmImages();
 
   safe('navigation', () => initNavigation(app));
   safe('recruiter', () => initRecruiter(app));
