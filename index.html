@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>VAIBHAV ZIPARE — A WORK IN PROGRESS.</title>
+    <meta name="theme-color" content="#080808">
+    <meta name="color-scheme" content="dark light">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="preload" as="image" type="image/webp" href="images/portraits/front-820.webp" imagesrcset="images/portraits/front-520.webp 520w, images/portraits/front-820.webp 820w, images/portraits/front-1200.webp 1200w" imagesizes="(max-width: 700px) 86vw, 540px">
+    <script>
+      (function () {
+        try {
+          var d = document.documentElement;
+          var q = new URLSearchParams(location.search);
+          if (!sessionStorage.getItem('vz-intro') && !location.hash && q.get('mode') !== 'recruiter' && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            d.classList.add('intro-pending');
+            setTimeout(function () { d.classList.remove('intro-pending'); }, 4000);
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <!--SEO-->
+    <script type="module" src="/src/js/main.js"></script>
+  </head>
+  <body data-mode="documentary">
+    <a class="skip-link" href="#main">Skip to the story</a>
+    <div class="grain" aria-hidden="true"></div>
+    <!--HEADER-->
+
+    <main id="main" tabindex="-1">
+      <div id="documentary" data-view="documentary">
+        <!--DOCUMENTARY-->
+      </div>
+      <div id="recruiter" class="rec" data-view="recruiter" hidden>
+        <!--RECRUITER-->
+      </div>
+    </main>
+
+    <dialog id="lightbox" class="lightbox" aria-label="Photograph viewer" data-lenis-prevent>
+      <figure class="lightbox__fig"><img id="lightbox-img" alt=""><figcaption class="lightbox__cap"><span class="label" id="lightbox-meta"></span><span id="lightbox-text"></span></figcaption></figure>
+      <button type="button" class="icon-btn lightbox__close" data-lb="close" aria-label="Close viewer">✕</button>
+      <button type="button" class="icon-btn lightbox__prev" data-lb="prev" aria-label="Previous photograph">←</button>
+      <button type="button" class="icon-btn lightbox__next" data-lb="next" aria-label="Next photograph">→</button>
+      <p class="label lightbox__count" id="lightbox-count" aria-live="polite"></p>
+    </dialog>
+
+
+    <noscript>
+      <p class="noscript">This is an interactive documentary and works best with JavaScript turned on, but everything above is readable without it.</p>
+    </noscript>
+  </body>
+</html>

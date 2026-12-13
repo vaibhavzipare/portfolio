@@ -1,0 +1,42 @@
+/* film grain: a small pre-rendered noise tile, cheap to composite */
+.grain { position: fixed; inset: -50%; width: 200%; height: 200%; z-index: 90; pointer-events: none; opacity: 0.07; background-image: url('/images/grain.png'); background-size: 128px 128px; animation: grain 1.2s steps(6) infinite; }
+body[data-mode='recruiter'] .grain { display: none; }
+@keyframes grain {
+  0% { transform: translate(0, 0); }
+  20% { transform: translate(-3%, 2%); }
+  40% { transform: translate(2%, -3%); }
+  60% { transform: translate(-2%, -1%); }
+  80% { transform: translate(3%, 3%); }
+  100% { transform: translate(0, 0); }
+}
+
+/* opening title card (added by JS, skippable, ~2.4s) */
+.intro-card { position: fixed; inset: 0; z-index: 300; background: var(--black); display: grid; place-items: center; text-align: center; padding: 24px; transition: opacity 700ms ease-in-out; }
+.intro-card.is-out { opacity: 0; pointer-events: none; }
+.intro-card__inner { display: grid; gap: 14px; }
+.intro-card__a, .intro-card__b, .intro-card__c { opacity: 0; transform: translateY(12px); animation: introIn 700ms var(--ease) forwards; }
+.intro-card__a { animation-delay: 150ms; }
+.intro-card__b { font: 400 clamp(56px, 13vw, 160px)/0.9 var(--f-display); letter-spacing: 0.03em; animation-delay: 550ms; }
+.intro-card__c { animation-delay: 1100ms; }
+.intro-card__c span { display: inline-block; padding: 4px 12px; background: var(--red); font: 500 12px var(--f-mono); letter-spacing: 0.14em; }
+.intro-card__actions { display: grid; justify-items: center; gap: 14px; margin-top: 28px; opacity: 0; transform: translateY(12px); animation: introIn 700ms var(--ease) 1500ms forwards; }
+.intro-card__start { padding: 16px 28px; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; display: inline-flex; align-items: center; gap: 12px; }
+.intro-card__quiet { background: none; border: 0; color: var(--muted); font: 500 12px var(--f-mono); letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; padding: 8px; text-decoration: underline; text-underline-offset: 4px; }
+.intro-card__quiet:hover, .intro-card__quiet:focus-visible { color: var(--white); }
+.intro-card__hint { color: var(--muted); }
+.intro-card__skip { position: absolute; right: var(--margin); bottom: 24px; }
+@keyframes introIn { to { opacity: 1; transform: none; } }
+
+.rec-dot { animation: blink 1.6s steps(2, start) infinite; }
+.status:not(.status--live) .rec-dot, .tag .rec-dot { animation: none; }
+@keyframes blink { 50% { opacity: 0.25; } }
+
+.link-btn, .btn, .icon-btn, .filter { -webkit-tap-highlight-color: transparent; }
+.menu:not([hidden]) { animation: fadeIn 200ms ease-out; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  .grain { animation: none; }
+  .intro-card { display: none; }
+}

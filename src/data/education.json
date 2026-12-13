@@ -1,0 +1,24 @@
+[
+  {
+    "id": "diploma",
+    "institution": "Solapur Education Society Polytechnic",
+    "place": "Solapur",
+    "degree": "Diploma in Computer Technology",
+    "start": "2021-01",
+    "end": "2025-05",
+    "dateLabel": "Jan 2021 – May 2025",
+    "status": "completed",
+    "narrative": "I started with a Diploma in Computer Technology at Solapur Education Society Polytechnic. It's where I went from learning programming to building things with it: an Android app for college events, then a smart-farming system."
+  },
+  {
+    "id": "btech",
+    "institution": "Sanjay Ghodawat Institute",
+    "place": null,
+    "degree": "Bachelor of Technology (B.Tech)",
+    "start": "2025-08",
+    "end": null,
+    "dateLabel": "Aug 2025 – present",
+    "status": "current",
+    "narrative": "In August 2025 I began a B.Tech at Sanjay Ghodawat Institute. This is the chapter I'm in right now."
+  }
+]

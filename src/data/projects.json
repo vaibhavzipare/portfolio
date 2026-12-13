@@ -1,0 +1,181 @@
+[
+  {
+    "id": "concretepoa",
+    "name": "ConcretePOA",
+    "kicker": "Legal-tech MVP",
+    "logline": "Upload a power-of-attorney document a bank rejected, and find out why.",
+    "dates": {
+      "start": "2026-03",
+      "end": "2026-03",
+      "label": "Mar 2026"
+    },
+    "status": {
+      "label": "Live MVP",
+      "note": "A first working version, built to get feedback from real people."
+    },
+    "problem": "When elderly people give someone Power of Attorney to manage their bank accounts, banks reject the document again and again, with no clear reason and no published rules. Bills go unpaid, accounts get frozen and families are left helpless.",
+    "motivation": "I build things when I see problems, and this one really bothered me.",
+    "solution": [
+      "Upload a rejected POA document",
+      "AI explains exactly why it was rejected",
+      "Gives the specific fix for that particular bank",
+      "Tracks submissions across institutions",
+      "Sends renewal alerts before documents expire"
+    ],
+    "contribution": "The idea and the build. I used AI as my co-builder throughout: I had the idea, and AI helped me execute it.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "Prisma",
+      "Groq AI"
+    ],
+    "journey": null,
+    "lessons": null,
+    "feedbackCall": "It's an MVP: not perfect, not polished, but live. If you've dealt with POA rejections at a bank, or you're an elder-law attorney or caregiver, I'd like to hear what's missing. If you're a student or builder, let's connect.",
+    "links": {
+      "github": null,
+      "linkedin": null
+    },
+    "images": [],
+    "evolution": null
+  },
+  {
+    "id": "algovision",
+    "name": "AlgoVision",
+    "kicker": "Interactive learning platform",
+    "logline": "Watch algorithms run, step by step, with the speed and input size in your hands.",
+    "dates": {
+      "start": "2026-03",
+      "end": "2026-03",
+      "label": "Mar 2026"
+    },
+    "status": {
+      "label": "Deployed online",
+      "note": null
+    },
+    "problem": "Theoretical concepts in Data Structures & Algorithms don't automatically turn into practical understanding.",
+    "motivation": "To bridge the gap between theoretical concepts and practical understanding by making algorithms visible.",
+    "solution": [
+      "Real-time visualisation of algorithms such as sorting and searching",
+      "Adjustable speed and input size for experimenting",
+      "A friendly interface for beginners and students",
+      "A way to see time complexity and algorithm behaviour visually"
+    ],
+    "contribution": "I developed the platform.",
+    "stack": [],
+    "journey": null,
+    "lessons": null,
+    "feedbackCall": null,
+    "links": {
+      "github": null,
+      "linkedin": null
+    },
+    "images": [],
+    "evolution": null
+  },
+  {
+    "id": "android-aid",
+    "name": "Android Aid",
+    "kicker": "Developer tool",
+    "logline": "A searchable companion for fixing common Android errors faster.",
+    "dates": {
+      "start": "2025-04",
+      "end": "2025-04",
+      "label": "Apr 2025"
+    },
+    "status": null,
+    "problem": "Developers and learners need to fix common Android errors faster.",
+    "motivation": null,
+    "solution": [
+      "A searchable database of common issues, error codes and solutions"
+    ],
+    "contribution": null,
+    "stack": [],
+    "journey": null,
+    "lessons": null,
+    "feedbackCall": null,
+    "links": {
+      "github": null,
+      "linkedin": null
+    },
+    "images": [],
+    "evolution": null
+  },
+  {
+    "id": "bhudhan",
+    "name": "BHUDHAN",
+    "kicker": "IoT + AI smart farming",
+    "logline": "Real-time field monitoring and prediction tools for modern agriculture.",
+    "dates": {
+      "start": "2024-12",
+      "end": "2025-04",
+      "label": "Dec 2024 – Apr 2025"
+    },
+    "status": {
+      "label": "Built",
+      "note": null
+    },
+    "problem": "Indian agriculture needs better productivity, resource optimisation and sustainability, and farmers need accessible tools to get there.",
+    "motivation": null,
+    "solution": [
+      "Smart irrigation automation using Arduino and moisture sensors",
+      "Crop yield prediction and crop production forecasting with machine learning",
+      "Weather forecasting through APIs, with PDF report generation",
+      "A web dashboard with interactive data visualisation",
+      "Government schemes and farmer profile management",
+      "Secure login with Firebase Authentication"
+    ],
+    "contribution": null,
+    "stack": [
+      "Arduino",
+      "Moisture sensors",
+      "Machine learning",
+      "Weather APIs",
+      "Firebase Authentication"
+    ],
+    "journey": null,
+    "lessons": null,
+    "feedbackCall": null,
+    "links": {
+      "github": null,
+      "linkedin": null
+    },
+    "images": [],
+    "evolution": null
+  },
+  {
+    "id": "easy-event",
+    "name": "Easy Event",
+    "kicker": "Mobile app for college life",
+    "logline": "A mobile app for organising and managing college events.",
+    "dates": {
+      "start": "2024-08",
+      "end": "2024-08",
+      "label": "Aug 2024"
+    },
+    "status": null,
+    "problem": null,
+    "motivation": null,
+    "solution": [
+      "Candidate registration and login",
+      "Event registration",
+      "Event spot booking",
+      "Secure payment",
+      "Direct communication with the host"
+    ],
+    "contribution": null,
+    "stack": [],
+    "journey": null,
+    "lessons": null,
+    "feedbackCall": null,
+    "links": {
+      "github": null,
+      "linkedin": null
+    },
+    "images": [],
+    "evolution": null
+  }
+]

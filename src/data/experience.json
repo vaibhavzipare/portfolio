@@ -1,0 +1,65 @@
+{
+  "positions": [
+    {
+      "id": "vision-studio",
+      "organisation": "Vision Studio",
+      "title": "Founder",
+      "start": "2023-01",
+      "end": null,
+      "dateLabel": "Jan 2023 – present",
+      "type": "venture",
+      "summary": "A custom clothing printing brand focused on design, branding and delivering unique, personalised products."
+    },
+    {
+      "id": "mood-indigo",
+      "organisation": "Mood Indigo, IIT Bombay",
+      "title": "Indigo Squad Member",
+      "start": "2025-09",
+      "end": "2025-12",
+      "dateLabel": "Sep 2025 – Dec 2025",
+      "type": "campus",
+      "summary": "Promoted IIT Bombay's Mood Indigo festival through social media and campus outreach, reaching 500+ students."
+    },
+    {
+      "id": "techfest",
+      "organisation": "Techfest, IIT Bombay",
+      "title": "Campus Ambassador",
+      "start": "2025-07",
+      "end": "2025-12",
+      "dateLabel": "Jul 2025 – Dec 2025",
+      "type": "campus",
+      "summary": null
+    },
+    {
+      "id": "azure",
+      "organisation": "Microsoft Azure",
+      "title": "Trainee",
+      "start": "2024-07",
+      "end": "2024-08",
+      "dateLabel": "Jul 2024 – Aug 2024",
+      "type": "training",
+      "location": "Solapur, Maharashtra, India",
+      "summary": null
+    }
+  ],
+  "volunteering": [
+    {
+      "id": "internshala",
+      "organisation": "Internshala",
+      "title": "ISP",
+      "start": "2025-10",
+      "end": null,
+      "dateLabel": "Oct 2025 – present",
+      "summary": null
+    },
+    {
+      "id": "sgi-volunteer",
+      "organisation": "Sanjay Ghodawat Institute",
+      "title": "Volunteer",
+      "start": "2026-03",
+      "end": "2026-03",
+      "dateLabel": "Mar 2026",
+      "summary": null
+    }
+  ]
+}

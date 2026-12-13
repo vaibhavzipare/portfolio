@@ -1,0 +1,15 @@
+{
+  "certifications": [
+    { "name": "Google AI Essentials", "issuer": "Google", "date": "Dec 2026", "url": "https://www.coursera.org/account/accomplishments/specialization/certificate/XKCLENXDQ5PI", "track": "AI" },
+    { "name": "Ignite", "issuer": "Wadhwani Foundation", "date": "Oct 2026", "url": null, "track": "Entrepreneurship" },
+    { "name": "AI/ML for Geodata Analytics", "issuer": "Indian Institute of Remote Sensing (IIRS), ISRO", "date": "Sep 2026", "url": null, "track": "AI" },
+    { "name": "CS250: Python for Data Science", "issuer": "Saylor Academy", "date": "Dec 2025", "url": null, "track": "Data" },
+    { "name": "Tata: Data Visualisation, Empowering Business with Effective Insights (job simulation)", "issuer": "Forage", "date": "Aug 2025", "url": "https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/ifobHAoMjQs9s6bKS/MyXvBcppsW2FkNYCX_ifobHAoMjQs9s6bKS_dkBjr7WPXANXqMc6F_1756192672487_completion_certificate.pdf", "track": "Data" },
+    { "name": "Android Development", "issuer": "UEF Edtech Pvt Ltd", "date": "Jul 2024", "url": null, "track": "Android" },
+    { "name": "Cybersecurity Essentials", "issuer": "Cisco", "date": null, "url": null, "track": "Security" }
+  ],
+  "achievements": [
+    { "title": "Reached 500+ students for Mood Indigo, IIT Bombay", "text": "Through social media and campus outreach as an Indigo Squad member (Sep – Dec 2025).", "date": "2025" },
+    { "title": "Took ConcretePOA from idea to a live MVP", "text": "Built and deployed a first working version in March 2026 and opened it up for real feedback.", "date": "2026" }
+  ]
+}

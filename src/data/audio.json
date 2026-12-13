@@ -1,0 +1,17 @@
+{
+  "soundtrack": {
+    "file": "/audio/theme.mp3",
+    "credit": null,
+    "volume": 0.35,
+    "autoplay": true
+  },
+  "narration": {
+    "chapter-00": null,
+    "chapter-01": null,
+    "chapter-02": null,
+    "chapter-03": null,
+    "chapter-04": null,
+    "chapter-05": null,
+    "chapter-06": null
+  }
+}

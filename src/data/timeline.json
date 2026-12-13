@@ -1,0 +1,228 @@
+[
+  {
+    "id": "t-diploma-start",
+    "date": "2021-01",
+    "dateLabel": "Jan 2021",
+    "track": "learning",
+    "title": "A diploma begins",
+    "text": "I started a Diploma in Computer Technology at Solapur Education Society Polytechnic.",
+    "photo": null,
+    "compact": false
+  },
+  {
+    "id": "t-vision-studio",
+    "date": "2023-01",
+    "dateLabel": "Jan 2023",
+    "track": "business",
+    "title": "Vision Studio",
+    "text": "I founded Vision Studio, a custom clothing printing brand built around design, branding and personalised products. It's still running.",
+    "photo": null,
+    "compact": false
+  },
+  {
+    "id": "t-devops",
+    "date": "2024-03",
+    "dateLabel": "26 Mar 2024",
+    "track": "stage",
+    "title": "DevOps, out loud",
+    "text": "I presented a DevOps topic to my class.",
+    "photo": null,
+    "compact": true
+  },
+  {
+    "id": "t-android-course",
+    "date": "2024-07",
+    "dateLabel": "Jul 2024",
+    "track": "learning",
+    "title": "Android, properly",
+    "text": "I took an Android Development course with UEF Edtech, and spent July and August as a trainee with Microsoft Azure.",
+    "photo": null,
+    "compact": false
+  },
+  {
+    "id": "t-easy-event",
+    "date": "2024-08",
+    "dateLabel": "Aug 2024",
+    "track": "building",
+    "title": "Easy Event",
+    "text": "An app for college life: event registration, spot booking, payments and a direct line to the host.",
+    "project": "easy-event",
+    "photo": null,
+    "compact": false
+  },
+  {
+    "id": "t-bhudhan",
+    "date": "2024-12",
+    "dateLabel": "Dec 2024 – Apr 2025",
+    "track": "building",
+    "title": "BHUDHAN",
+    "text": "A smart-farming system that joined Arduino moisture sensors with machine learning, weather data and a web dashboard.",
+    "project": "bhudhan",
+    "photo": null,
+    "compact": false
+  },
+  {
+    "id": "t-dipex",
+    "date": "2025-02",
+    "dateLabel": "17 Feb 2025",
+    "track": "stage",
+    "title": "DIPEX 2025",
+    "text": "I was at the Idea Presentation Round for the Solapur region.",
+    "photo": null,
+    "compact": false
+  },
+  {
+    "id": "t-sprint",
+    "date": "2025-02",
+    "dateLabel": "25 Feb 2025",
+    "track": "stage",
+    "title": "The Startup Sprint: Idea Battle",
+    "text": "I pitched BHUDHAN at Hirachand Nemchand College of Commerce, Solapur.",
+    "project": "bhudhan",
+    "photo": null,
+    "compact": false
+  },
+  {
+    "id": "t-android-aid",
+    "date": "2025-04",
+    "dateLabel": "Apr 2025",
+    "track": "building",
+    "title": "Android Aid",
+    "text": "A searchable database of common Android errors and their fixes, for developers and learners.",
+    "project": "android-aid",
+    "photo": null,
+    "compact": false
+  },
+  {
+    "id": "t-diploma-end",
+    "date": "2025-05",
+    "dateLabel": "May 2025",
+    "track": "learning",
+    "title": "Diploma complete",
+    "text": "I finished the diploma, with a few projects built along the way.",
+    "photo": null,
+    "compact": false
+  },
+  {
+    "id": "t-techfest",
+    "date": "2025-07",
+    "dateLabel": "Jul – Dec 2025",
+    "track": "community",
+    "title": "Techfest, IIT Bombay",
+    "text": "I joined Techfest as a Campus Ambassador.",
+    "photo": null,
+    "compact": false
+  },
+  {
+    "id": "t-btech",
+    "date": "2025-08",
+    "dateLabel": "Aug 2025",
+    "track": "learning",
+    "title": "B.Tech",
+    "text": "I began a B.Tech at Sanjay Ghodawat Institute.",
+    "photo": null,
+    "compact": false
+  },
+  {
+    "id": "t-forage",
+    "date": "2025-08",
+    "dateLabel": "Aug 2025",
+    "track": "learning",
+    "title": "Data visualisation, simulated",
+    "text": "I completed Tata's data visualisation job simulation on Forage.",
+    "photo": null,
+    "compact": true
+  },
+  {
+    "id": "t-mood-indigo",
+    "date": "2025-09",
+    "dateLabel": "Sep – Dec 2025",
+    "track": "community",
+    "title": "Mood Indigo, IIT Bombay",
+    "text": "As an Indigo Squad member I promoted the festival through social media and campus outreach, reaching 500+ students.",
+    "photo": null,
+    "compact": false
+  },
+  {
+    "id": "t-internshala",
+    "date": "2025-10",
+    "dateLabel": "Oct 2025",
+    "track": "community",
+    "title": "Internshala",
+    "text": "I started as an Internshala ISP.",
+    "photo": null,
+    "compact": true
+  },
+  {
+    "id": "t-saylor",
+    "date": "2025-12",
+    "dateLabel": "Dec 2025",
+    "track": "learning",
+    "title": "Python for Data Science",
+    "text": "I completed Saylor Academy's CS250, Python for Data Science.",
+    "photo": null,
+    "compact": true
+  },
+  {
+    "id": "t-concretepoa",
+    "date": "2026-03",
+    "dateLabel": "Mar 2026",
+    "track": "building",
+    "title": "ConcretePOA goes live",
+    "text": "I saw a problem that bothered me, power-of-attorney documents being rejected by banks without explanation, and shipped a live MVP with AI as my co-builder.",
+    "project": "concretepoa",
+    "photo": null,
+    "compact": false
+  },
+  {
+    "id": "t-algovision",
+    "date": "2026-03",
+    "dateLabel": "Mar 2026",
+    "track": "building",
+    "title": "AlgoVision",
+    "text": "An interactive platform that makes algorithms visible, built so theory and practice meet.",
+    "project": "algovision",
+    "photo": null,
+    "compact": false
+  },
+  {
+    "id": "t-sgi-volunteer",
+    "date": "2026-03",
+    "dateLabel": "Mar 2026",
+    "track": "community",
+    "title": "Volunteering at Sanjay Ghodawat Institute",
+    "text": "I volunteered at my institute.",
+    "photo": null,
+    "compact": false
+  },
+  {
+    "id": "t-iirs",
+    "date": "2026-09",
+    "dateLabel": "Sep 2026",
+    "track": "learning",
+    "title": "AI/ML for Geodata Analytics",
+    "text": "I completed a course from the Indian Institute of Remote Sensing (IIRS), ISRO.",
+    "photo": null,
+    "compact": true
+  },
+  {
+    "id": "t-ignite",
+    "date": "2026-10",
+    "dateLabel": "Oct 2026",
+    "track": "learning",
+    "title": "Ignite",
+    "text": "I completed Ignite with the Wadhwani Foundation.",
+    "photo": null,
+    "compact": true
+  },
+  {
+    "id": "t-google-ai",
+    "date": "2026-12",
+    "dateLabel": "Dec 2026",
+    "track": "learning",
+    "title": "Google AI Essentials",
+    "text": "I completed Google's AI Essentials.",
+    "photo": null,
+    "compact": true
+  }
+]

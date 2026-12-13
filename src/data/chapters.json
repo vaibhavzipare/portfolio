@@ -1,0 +1,103 @@
+{
+  "ch01": {
+    "label": "The Beginning",
+    "headline": "Every story begins with curiosity.",
+    "lede": "I didn't start with a grand plan. I started with a diploma, an interest in how software works, and a habit of building the thing instead of only reading about it.",
+    "portraitCaption": "Solapur, Maharashtra",
+    "reelTitle": "The full reel",
+    "reelNote": "Learning, building, running a brand and showing up on campus: filter the reel by thread.",
+    "alongTitle": "Along the way",
+    "alongNote": "Smaller milestones, courses and certificates that didn't need a full scene of their own."
+  },
+  "ch02": {
+    "label": "The Builder",
+    "headline": "Ideas are meant to be built.",
+    "lede": "Five things I've built, newest first. Here's the short version of each. The full write-ups live on my LinkedIn."
+  },
+  "ch03": {
+    "label": "Beyond the Code",
+    "headline": "Not defined by a single domain.",
+    "essay": "Code is one way I work, not the only one. Running a small brand, helping out at campus events and studying data and AI all pull in different directions, and I like that.",
+    "legend": "Experience is what I've done. Learning is what I'm studying or have completed courses in. Exploring is where I'm still finding my footing.",
+    "quoteSource": "From my LinkedIn summary",
+    "rows": [
+      {
+        "id": "entrepreneurship",
+        "tag": "Experience",
+        "title": "Entrepreneurship",
+        "text": "Since January 2023 I've run Vision Studio, a custom clothing printing brand. It means design, branding and delivering something personal to each customer, and it's where I've practised owning a business end to end."
+      },
+      {
+        "id": "campus",
+        "tag": "Experience",
+        "title": "Campus and community",
+        "text": "Campus Ambassador for Techfest and an Indigo Squad member for Mood Indigo, both at IIT Bombay. I'm also an Internshala ISP, and I volunteered at my own institute."
+      },
+      {
+        "id": "business",
+        "tag": "Learning",
+        "title": "Business and management",
+        "text": "Business planning, project management, new business development and start-up leadership are the skills I list alongside Vision Studio, and the ones I'm building up next to my engineering degree."
+      },
+      {
+        "id": "data-ai",
+        "tag": "Learning",
+        "title": "Data, AI and ML",
+        "text": "Python for Data Science, a data-visualisation job simulation, AI/ML for Geodata Analytics from IIRS (ISRO) and Google AI Essentials. Alongside them I've built projects with machine learning or AI inside, like BHUDHAN and ConcretePOA."
+      },
+      
+      {
+        "id": "speaking",
+        "tag": "Exploring",
+        "title": "Public speaking",
+        "text": "Something I'm working at, covered properly in Chapter 04."
+      }
+    ]
+  },
+  "ch04": {
+    "label": "Finding My Voice",
+    "headline": "Learning to communicate, not just create.",
+    "statement": "I'm still learning to speak in public.",
+    "text": "Through my college years I've given a lot of presentations. Building something and explaining it turn out to be two different skills, and the second one is the one I'm working on.",
+    "arenasTitle": "Where I've practised so far",
+    "arenas": [
+      {
+        "label": "College presentations",
+        "text": "Numerous presentations throughout my college journey, including a DevOps session in class on 26 March 2024."
+      },
+      {
+        "label": "Idea competitions",
+        "text": "Pitched BHUDHAN at The Startup Sprint: Idea Battle at Hirachand Nemchand College of Commerce, Solapur (25 February 2025). Also at the DIPEX 2025 Idea Presentation Round, Solapur Region (17 February 2025)."
+      },
+      {
+        "label": "Campus outreach",
+        "text": "Techfest campus ambassador, Mood Indigo promotions (500+ students reached) and Internshala ISP."
+      },
+      {
+        "label": "Volunteering",
+        "text": "Volunteered at Sanjay Ghodawat Institute in March 2026."
+      },
+      {
+        "label": "Building for events",
+        "text": "Easy Event, an app I built to help students organise and manage college events."
+      }
+    ],
+    "photoCaption": "Event photographs go here."
+  },
+  "ch05": {
+    "label": "The Unfinished",
+    "headline": "Not everything has been figured out.",
+    "changelogTitle": "Changelog"
+  },
+  "ch06": {
+    "label": "What's Next?",
+    "headline": "THIS IS NOT THE END.",
+    "sub": "It's simply where the story stands today.",
+    "ask": "If you've ever dealt with a bank rejecting a power-of-attorney document, I'd like to hear what happened. If you build things too, let's talk.",
+    "credits": [
+      "A story by Vaibhav Zipare.",
+      "Written, designed and built by me."
+    ],
+    "tbc": "TO BE CONTINUED..."
+  }
+}

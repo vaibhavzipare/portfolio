@@ -1,0 +1,61 @@
+{
+  "name": "Vaibhav Zipare",
+  "siteTitle": "VAIBHAV ZIPARE — A WORK IN PROGRESS.",
+  "tagline": "An ongoing story of curiosity, creation and ambition.",
+  "headline": "Founder: Vision Studio | Tech Explorer on a Code Quest | Floating Between Android, Web & Data | Python Padawan",
+  "roleLine": "Student entrepreneur. Builder. Explorer.",
+  "location": "Solapur, Maharashtra, India",
+  "year": "2026",
+  "metaDescription": "Vaibhav Zipare is a student entrepreneur from Solapur, India: founder of Vision Studio, building web, Android and AI/ML projects. An interactive personal documentary, still being written.",
+  "intro": [
+    "I'm a student entrepreneur from Solapur, working where creativity meets technology.",
+    "I run Vision Studio, a custom clothing printing brand, and I build web, Android and AI/ML projects when I notice a problem worth solving. I'm also learning to speak in public, which started with the presentations I gave through college.",
+    "I like turning ideas into things that exist, whether that's a printed product or a piece of software."
+  ],
+  "linkedinSummaryQuote": "I enjoy turning ideas into reality — whether it's a physical product or a digital solution.",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/vaibhav-zipare-388006286/",
+    "linkedinProjects": "https://www.linkedin.com/in/vaibhav-zipare-388006286/details/projects/"
+  },
+  "contact": {
+    "email": null,
+    "github": null
+  },
+  "resume": {
+    "file": null,
+    "label": "Résumé"
+  },
+  "availability": {
+    "enabled": false,
+    "text": null
+  },
+  "skills": {
+    "technical": [
+      "Python",
+      "Java",
+      "Core Java",
+      "Android Development",
+      "Web Development",
+      "Flask",
+      "Firebase",
+      "APIs",
+      "Payment Gateways",
+      "Machine Learning",
+      "Core ML",
+      "Artificial Intelligence",
+      "Data Science",
+      "Data Science Foundations",
+      "Internet of Things (IoT)",
+      "Microsoft Azure",
+      "Cybersecurity"
+    ],
+    "management": [
+      "Business Ownership",
+      "Start-up Leadership",
+      "Startup Development",
+      "New Business Development",
+      "Business Planning",
+      "Project Management"
+    ]
+  }
+}

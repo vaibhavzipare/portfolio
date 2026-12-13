@@ -1,0 +1,62 @@
+[
+  {
+    "image": "gallery/public-speaking/devops-presentation-01.webp",
+    "title": "DevOps classroom presentation",
+    "date": "2024-03-26",
+    "category": "public-speaking"
+  },
+  {
+    "image": "gallery/public-speaking/devops-presentation-02.webp",
+    "title": "DevOps classroom presentation",
+    "date": "2024-03-26",
+    "category": "public-speaking"
+  },
+  {
+    "image": "gallery/public-speaking/classroom-audience-01.webp",
+    "title": "Classroom presentation and audience",
+    "date": null,
+    "category": "public-speaking"
+  },
+  {
+    "image": "gallery/public-speaking/classroom-audience-02.webp",
+    "title": "Addressing a classroom audience",
+    "date": null,
+    "category": "public-speaking"
+  },
+  {
+    "image": "gallery/public-speaking/classroom-audience-03.webp",
+    "title": "Classroom presentation",
+    "date": null,
+    "category": "public-speaking"
+  },
+  {
+    "image": "gallery/entrepreneurship/dipex-2025.webp",
+    "title": "DIPEX 2025 Idea Presentation Round, Solapur",
+    "date": "2025-02-17",
+    "category": "entrepreneurship"
+  },
+  {
+    "image": "gallery/entrepreneurship/bhudhan-startup-sprint.webp",
+    "title": "BHUDHAN pitch — The Startup Sprint: Idea Battle",
+    "date": "2025-02-25",
+    "category": "entrepreneurship"
+  },
+  {
+    "image": "gallery/teamwork/group-experience-2024.webp",
+    "title": "Group experience — activity to confirm",
+    "date": "2024-09-21",
+    "category": "teamwork"
+  },
+  {
+    "image": "gallery/teamwork/technoverse.webp",
+    "title": "Technoverse — technical event teamwork",
+    "date": null,
+    "category": "teamwork"
+  },
+  {
+    "image": "gallery/recognition/recognition-2025.webp",
+    "title": "Recognition photograph — award to confirm",
+    "date": "2025-03-24",
+    "category": "recognition"
+  }
+]
