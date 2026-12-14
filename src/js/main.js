@@ -73,7 +73,7 @@ function playIntro() {
         sessionStorage.setItem('vz-intro', '1');
       } catch (e) {}
       card.classList.add('is-out');
-      setTimeout(() => card.remove(), 750);
+      setTimeout(() => card.remove(), 400);
       resolve();
     };
     const enter = (sound) => {

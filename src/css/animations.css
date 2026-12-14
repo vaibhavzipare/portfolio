@@ -11,7 +11,7 @@ body[data-mode='recruiter'] .grain { display: none; }
 }
 
 /* opening title card (added by JS, skippable, ~2.4s) */
-.intro-card { position: fixed; inset: 0; z-index: 300; background: var(--black); display: grid; place-items: center; text-align: center; padding: 24px; transition: opacity 700ms ease-in-out; }
+.intro-card { position: fixed; inset: 0; z-index: 300; background: var(--black); display: grid; place-items: center; text-align: center; padding: 24px; transition: opacity 350ms ease-in-out; }
 .intro-card.is-out { opacity: 0; pointer-events: none; }
 .intro-card__inner { display: grid; gap: 14px; }
 .intro-card__a, .intro-card__b, .intro-card__c { opacity: 0; transform: translateY(12px); animation: introIn 700ms var(--ease) forwards; }
